@@ -30,4 +30,4 @@ end
 
 ##.choose
 
-Read [[Choose]] for more on how to use this.
+Read [[Choose]] for more info.
