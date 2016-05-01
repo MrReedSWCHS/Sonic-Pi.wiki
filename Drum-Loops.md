@@ -22,15 +22,15 @@ end
 ```
 
 ##beat_stretch
-We can even tell the sample to stretch or compress to last a certain number of beats by using the `beat_stretch` option.
+We can even tell the sample last a certain number of beat using `, beat_stretch:`
 
 If we know the number of beats the sample lasts (e.g. 4), we know how long to sleep!
 
 ```ruby
-use_bpm 120
 live_loop :drums do
-	sample :loop_amen, beat_stretch: 4
-	sleep 4
+use_bpm 120
+sample :loop_amen, beat_stretch: 4
+sleep 4
 end
 ```
 
