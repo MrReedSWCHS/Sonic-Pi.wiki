@@ -1,4 +1,4 @@
-##Samples for looping
+##:loop_
 
 + Some Sonic Pi samples are made for looping
 + You can tell this because they have `loop_` in the name
@@ -33,3 +33,5 @@ live_loop :drums do
 	sleep 4
 end
 ```
+
+Try changing the BPM; your sample will change length (and pitch) to fit perfectly!
