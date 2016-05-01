@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ##Samples for looping
 
 + Some Sonic Pi samples are made for looping
