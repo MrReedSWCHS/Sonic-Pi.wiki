@@ -1,4 +1,4 @@
-#Drum Loops
+[[_TOC_]]
 
 ##Samples for looping
 
