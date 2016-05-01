@@ -27,3 +27,7 @@ live_loop :guitar do
   sleep 4
 end
 ```
+
+##.choose
+
+Read [Choose] for more on how to use this.
