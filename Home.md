@@ -1,3 +1,5 @@
+<br>
+#Sonic Pi at SWCHS
 ![Logo](https://github.com/MrReedSWCHS/Sonic-Pi/blob/master/images/pi2.png)
 
 ##[[Hints]]
@@ -8,6 +10,10 @@
     * BPM / Speed / Tempo
 
 ##[[Challenges + Ideas]]
+
+* Random Choices
+    * [[Randomness]]
+    * [[Choose]]
 
 ##Youtube Channels
 
