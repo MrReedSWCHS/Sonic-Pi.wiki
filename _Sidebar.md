@@ -2,7 +2,7 @@
 
 **[< Back Home](Home)**
 
-###Help
+##Help
 + __Random Choices__
   + [[Randomness]]
   + [[Choose]]
@@ -15,15 +15,16 @@
 * Examples will go here
 -->
 
-###Youtube Channels
+##Youtube Channels
 + [Help](https://www.youtube.com/playlist?list=PLUzqDorR42SS6uod2mBLqBETma7aZdws9)
 + [Y7 Showreel](https://www.youtube.com/watch?v=ESXvX3TYtS8&list=PLUzqDorR42SToijgv_GgE0QUtJM3d4FOL)
 + [Live Coding](https://www.youtube.com/watch?v=mtfrFecJqwc&list=PLUzqDorR42SQpTcLEXTBuj-D0rAYYI52A)
 
-###Useful Links
-+ [sonic-pi.net](http://www.sonic-pi.net)
-+ Blogs
+##Links
++ __Sonic Pi__
+	+ [sonic-pi.net](http://www.sonic-pi.net)
++ __Blogs__
   + [rbnrpi](https://rbnrpi.wordpress.com/)
-+ Ruby
++ __Ruby__
 	+ [Learn Ruby the Hard Way](http://learnrubythehardway.org/book/)
 	+ [Code Academy](https://www.codecademy.com/learn/ruby)
