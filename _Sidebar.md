@@ -6,4 +6,5 @@
     * [[Randomness]]
     * [[Choose]]
 * __Using Samples__
+    * [[Drum Loops]]
     * [[Rate Option]]
