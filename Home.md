@@ -7,11 +7,12 @@ ___
 #Get started
 
 * Random Choices
-  * [[Randomness]]
-  * [[Choose]]
+    * [[Randomness]]
+    * [[Choose]]
 
 * Using Samples
-  * [[Rate Option]]
+    * [[Rate Option]]
+
 ___
 
 #Youtube Channels
