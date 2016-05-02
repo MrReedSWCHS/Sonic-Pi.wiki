@@ -4,11 +4,11 @@
 
 ###Help
 * __Random Choices__
-   * [[Randomness]]
-   * [[Choose]]
+  * [[Randomness]]
+  * [[Choose]]
 * __Using Samples__
-   * [[Drum Loops]]
-   * [[Rate Option]]
+  * [[Drum Loops]]
+  * [[Rate Option]]
 
 <!--
 ###Examples
