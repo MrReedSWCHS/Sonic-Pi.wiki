@@ -1,5 +1,5 @@
 ##### Table of Contents  
-[Get Stared](#get-started)  
+[Get Started](#get-started)  
 [Youtube Channels](youtube-channels)  
 [Have a suggestion?](have-a-suggestion)
 ___
