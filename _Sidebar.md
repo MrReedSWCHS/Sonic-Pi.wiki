@@ -3,12 +3,13 @@
 **[< Back Home](Home)**
 
 ###Help
-* __Random Choices__
-	* [[Randomness]]
-	* [[Choose]]
-* __Using Samples__
-	* [[Drum Loops]]
-	* [[Rate Option]]
+* Help
+    * __Random Choices__
+	   * [[Randomness]]
+	   * [[Choose]]
+    * __Using Samples__
+	   * [[Drum Loops]]
+	   * [[Rate Option]]
 
 <!--
 ###Examples
