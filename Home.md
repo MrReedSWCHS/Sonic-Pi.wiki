@@ -9,7 +9,7 @@ ___
 * Random Choices
     * [[Randomness]]
     * [[Choose]]
-* Using Samples  
+* Using Samples    
     * [[Rate Option]]
 
 ___
