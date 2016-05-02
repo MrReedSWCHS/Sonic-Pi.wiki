@@ -2,6 +2,7 @@
 
 **[< Back Home](Home)**
 
+###Help
 * __Random Choices__
     * [[Randomness]]
     * [[Choose]]
