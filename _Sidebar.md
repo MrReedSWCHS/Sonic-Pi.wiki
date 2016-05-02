@@ -4,8 +4,18 @@
 
 ###Help
 * __Random Choices__
-    * [[Randomness]]
-    * [[Choose]]
+	* [[Randomness]]
+	* [[Choose]]
 * __Using Samples__
-    * [[Drum Loops]]
-    * [[Rate Option]]
+	* [[Drum Loops]]
+	* [[Rate Option]]
+
+<!--
+###Examples
+* Examples will go here
+-->
+
+###Youtube Channels
++ [Help](https://www.youtube.com/playlist?list=PLUzqDorR42SS6uod2mBLqBETma7aZdws9)
++ [Y7 Showreel](https://www.youtube.com/watch?v=ESXvX3TYtS8&list=PLUzqDorR42SToijgv_GgE0QUtJM3d4FOL)
++ [Live Coding](https://www.youtube.com/watch?v=mtfrFecJqwc&list=PLUzqDorR42SQpTcLEXTBuj-D0rAYYI52A)
