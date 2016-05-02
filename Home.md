@@ -1,20 +1,11 @@
-##### Table of Contents  
-[Get Started](#get-started)  
-[Youtube Channels](#youtube-channels)  
-[Have a suggestion?](#have-a-suggestion)
-___
-
-#Welcome
-
 Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas and code examples to expand your Sonic Pi compositions and live coding. [If you need some more basic help then click here.](http://mrreedswchs.github.io/Sonic-Pi/)
 
 #Get started
 
-* Random Choices
+* __Random Choices__
     * [[Randomness]]
     * [[Choose]]
-
-* Using Samples    
+* __Using Samples__
     * [[Rate Option]]
 
 #Youtube Channels
@@ -25,7 +16,7 @@ Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas a
 
 #Have a suggestion?
 
-* Submit your code idea [here][]
+* Submit your code idea
 * Ask to be a collaborator on this Wiki
 
 ___
