@@ -1,5 +1,3 @@
-#Are you experienced?
-
 Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas and code examples to expand your Sonic Pi compositions and live coding. [If you need some more basic help then click here.](http://mrreedswchs.github.io/Sonic-Pi/)
 
 ___
