@@ -1,7 +1,7 @@
 ##### Table of Contents  
 [Get Started](#get-started)  
-[Youtube Channels](youtube-channels)  
-[Have a suggestion?](have-a-suggestion)
+[Youtube Channels](#youtube-channels)  
+[Have a suggestion?](#have-a-suggestion)
 ___
 
 #Welcome
