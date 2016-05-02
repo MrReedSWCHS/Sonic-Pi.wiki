@@ -6,14 +6,15 @@ Choose an article from the sidebar >>>
 
 #Youtube Channels
 
-+ [Help videos](https://www.youtube.com/playlist?list=PLUzqDorR42SS6uod2mBLqBETma7aZdws9)
-+ [Year 7 Showreel](https://www.youtube.com/watch?v=ESXvX3TYtS8&list=PLUzqDorR42SToijgv_GgE0QUtJM3d4FOL)
-+ [Live Coding performances](https://www.youtube.com/watch?v=mtfrFecJqwc&list=PLUzqDorR42SQpTcLEXTBuj-D0rAYYI52A)
++ [Help](https://www.youtube.com/playlist?list=PLUzqDorR42SS6uod2mBLqBETma7aZdws9)
++ [Y7 Showreel](https://www.youtube.com/watch?v=ESXvX3TYtS8&list=PLUzqDorR42SToijgv_GgE0QUtJM3d4FOL)
++ [Live Coding](https://www.youtube.com/watch?v=mtfrFecJqwc&list=PLUzqDorR42SQpTcLEXTBuj-D0rAYYI52A)
 
-#Have a suggestion?
+<!--#Have a suggestion?
 
 * Submit your code idea
 * Ask to be a collaborator on this Wiki
+-->
 
 ___
 

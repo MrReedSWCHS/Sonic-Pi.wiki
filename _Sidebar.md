@@ -9,6 +9,7 @@
 + __Using Samples__
   + [[Drum Loops]]
   + [[Rate Option]]
+  + 
 
 <!--
 ###Examples
@@ -23,6 +24,7 @@
 ##Links
 + __Sonic Pi__
 	+ [sonic-pi.net](http://www.sonic-pi.net)
+	+ [Essentials Book (PDF Download)](https://raspberrypi.org/magpi-issues/Essentials_Sonic_Pi-v1.pdf)
 + __Blogs__
   + [rbnrpi](https://rbnrpi.wordpress.com/)
 + __Ruby__
