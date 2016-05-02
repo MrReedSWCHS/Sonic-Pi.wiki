@@ -2,11 +2,7 @@ Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas a
 
 #Get started
 
-* __Random Choices__
-    * [[Randomness]]
-    * [[Choose]]
-* __Using Samples__
-    * [[Rate Option]]
+Choose an article from the sidebar >>>
 
 #Youtube Channels
 
