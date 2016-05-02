@@ -1,5 +1,9 @@
 Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas and code examples to expand your Sonic Pi compositions and live coding. [If you need some more basic help then click here.](http://mrreedswchs.github.io/Sonic-Pi/)
 
+##### Table of Contents  
+[Get Stared](#get-started)  
+[Youtube Channels](youtube-channels)  
+[Have a suggestion?](have-a-suggestion)
 ___
 
 #Get started
@@ -11,15 +15,11 @@ ___
 * Using Samples    
     * [[Rate Option]]
 
-___
-
 #Youtube Channels
 
 + [Help videos](https://www.youtube.com/playlist?list=PLUzqDorR42SS6uod2mBLqBETma7aZdws9)
 + [Year 7 Showreel](https://www.youtube.com/watch?v=ESXvX3TYtS8&list=PLUzqDorR42SToijgv_GgE0QUtJM3d4FOL)
 + [Live Coding performances](https://www.youtube.com/watch?v=mtfrFecJqwc&list=PLUzqDorR42SQpTcLEXTBuj-D0rAYYI52A)
-
-___
 
 #Have a suggestion?
 
