@@ -9,7 +9,7 @@
 + __Using Samples__
   + [[Drum Loops]]
   + [[Rate Option]]
-  + [[Start and Finish]]
+  + [[Slicing]]
 
 <!--
 ###Examples
