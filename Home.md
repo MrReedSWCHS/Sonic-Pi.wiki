@@ -9,7 +9,6 @@ ___
 * Random Choices
     * [[Randomness]]
     * [[Choose]]
-
 * Using Samples
     * [[Rate Option]]
 
