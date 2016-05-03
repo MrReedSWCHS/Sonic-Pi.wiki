@@ -11,7 +11,7 @@ Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas a
 + __Random Choices__
   + [[Randomisation]]
   + [[Choose]]
-+ __Using Samples__
++ __Manipulating Samples__
   + [[Drum Loops]]
   + [[Rate Option]]
   + [[Slicing]]

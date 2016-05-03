@@ -11,7 +11,7 @@
 + __Random Choices__
   + [[Randomisation]]
   + [[Choose]]
-+ __Using Samples__
++ __Manipulating Samples__
   + [[Drum Loops]]
   + [[Rate Option]]
   + [[Slicing]]
