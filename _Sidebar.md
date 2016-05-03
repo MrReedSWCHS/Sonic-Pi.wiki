@@ -5,9 +5,9 @@
 ##Help
 + __Playing Notes__
   + [[Chords]]
-  + [[Scale]]
+  + [[Scales]]
 + __Random Choices__
-  + [[Randomness]]
+  + [[Randomisation]]
   + [[Choose]]
 + __Using Samples__
   + [[Drum Loops]]

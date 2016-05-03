@@ -5,9 +5,9 @@ Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas a
 ##Help
 + __Playing Notes__
   + [[Chords]]
-  + [[Scale]]
+  + [[Scales]]
 + __Random Choices__
-  + [[Randomness]]
+  + [[Randomisation]]
   + [[Choose]]
 + __Using Samples__
   + [[Drum Loops]]
@@ -34,6 +34,8 @@ Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas a
 + __Ruby__
 	+ [Learn Ruby the Hard Way](http://learnrubythehardway.org/book/)
 	+ [Code Academy](https://www.codecademy.com/learn/ruby)
+
+
 ___
 
 ![Logo](https://github.com/MrReedSWCHS/Sonic-Pi/blob/master/images/pi2.png)
