@@ -8,7 +8,7 @@ You might use this in a `live_loop`...
 
 ```ruby
 live_loop :random do
-  play choose ([60, 65, 72])
+  play choose([60, 65, 72])
   sleep 1
 end 
 ```
