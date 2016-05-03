@@ -4,6 +4,7 @@ Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas a
 
 ##Help
 + __Playing Notes__
+  + [[play_pattern]]
   + [[Chords]]
   + [[Scales]]
 + __Random Choices__

@@ -4,6 +4,7 @@
 
 ##Help
 + __Playing Notes__
+  + [[play_pattern]]
   + [[Chords]]
   + [[Scales]]
 + __Random Choices__
