@@ -4,7 +4,7 @@ Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas a
 
 Choose an article from the sidebar >>>
 
-Here is Sam Aaron's [official tutorial](https://github.com/samaaron/sonic-pi/tree/master/etc/doc/tutorial/en)
+<!--Here is Sam Aaron's [official tutorial](https://github.com/samaaron/sonic-pi/tree/master/etc/doc/tutorial/en)-->
 
 #Youtube Channels
 

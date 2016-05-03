@@ -3,6 +3,9 @@
 **[< Back Home](Home)**
 
 ##Help
++ __Playing Notes__
+  + [[Chords]]
+  + [[Scale]]
 + __Random Choices__
   + [[Randomness]]
   + [[Choose]]
