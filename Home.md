@@ -4,6 +4,7 @@ Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas a
 
 ##Help
 + __Playing Notes__
+  + [[Lists]]
   + [[play_pattern]]
   + [[Chords]]
   + [[Scales]]
@@ -35,7 +36,6 @@ Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas a
 + __Ruby__
 	+ [Learn Ruby the Hard Way](http://learnrubythehardway.org/book/)
 	+ [Code Academy](https://www.codecademy.com/learn/ruby)
-
 
 ___
 

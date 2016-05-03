@@ -4,10 +4,10 @@
 
 ##Help
 + __Playing Notes__
-  + [[Lists]]: Playing many notes
-  + [[play_pattern]]: Automating it
-  + [[Chords]]: Being lazy!
-  + [[Scales]]: Even more laziness!
+  + [[Lists]]
+  + [[play_pattern]]
+  + [[Chords]]
+  + [[Scales]]
 + __Random Choices__
   + [[Randomisation]]
   + [[Choose]]
