@@ -30,7 +30,7 @@ For example:
 play_pattern_timed [50, 52, 60, 62], [0.25]
 ```
 
-#Change the sleep even more
+##Change the sleep even more
 
 We can even tell `play_pattern_timed` a list of different `sleep` times:
 
@@ -50,3 +50,7 @@ sleep 0.5
 play 62
 sleep 0.25
 ```
+
+##What Next?
+
+Try `play_pattern_timed` with [[Chords]] or [[Scales]]

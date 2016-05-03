@@ -19,3 +19,7 @@ play [:c4, :e4, :g4]
 ##Randomisation
 
 Lists are also very useful in [[Randomisation]].
+
+##What Next?
+
+There is an even easier way to play [[Chords]]...
