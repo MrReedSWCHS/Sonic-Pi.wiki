@@ -23,8 +23,9 @@
 
 ##Links
 + __Sonic Pi__
-	+ [sonic-pi.net](http://www.sonic-pi.net)
-	+ [Essentials Book (PDF Download)](https://raspberrypi.org/magpi-issues/Essentials_Sonic_Pi-v1.pdf)
+    + [Official Tutorial](https://github.com/samaaron/sonic-pi/tree/master/etc/doc/tutorial/en)
+    + [sonic-pi.net](http://www.sonic-pi.net)
+    + [Essentials Book (PDF Download)](https://raspberrypi.org/magpi-issues/Essentials_Sonic_Pi-v1.pdf)
 + __Blogs__
   + [rbnrpi](https://rbnrpi.wordpress.com/)
 + __Ruby__
