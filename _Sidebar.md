@@ -8,6 +8,8 @@
   + [[play_pattern]]
   + [[Chords]]
   + [[Scales]]
++ __Changing the sounds__
+  + [[Synths]]
 + __Random Choices__
   + [[Randomisation]]
   + [[Choose]]
