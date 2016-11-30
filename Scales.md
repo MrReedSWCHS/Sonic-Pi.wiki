@@ -1,6 +1,6 @@
 Playing [[Lists]] of notes like `[:c3, :e3, :g3]` is useful...
 
-...particularly when we use [play_pattern] and `play_pattern_timed`
+...particularly when we use [[play_pattern]] and `play_pattern_timed`
 
 ##scale
 
