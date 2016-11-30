@@ -8,6 +8,8 @@ Welcome to the **Sonic Pi Challenge Wiki**. This is a collection of good ideas a
   + [[play_pattern]]
   + [[Chords]]
   + [[Scales]]
++ __Changing the sounds__
+  + [[Synths]]
 + __Random Choices__
   + [[Randomisation]]
   + [[Choose]]
