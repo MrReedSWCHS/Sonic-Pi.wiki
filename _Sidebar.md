@@ -2,7 +2,7 @@
 
 **[< Back Home](Home)**
 
-##Help
+## Help
 + __Playing Notes__
   + [[Lists]]
   + [[play_pattern]]
@@ -23,12 +23,12 @@
 * Examples will go here
 -->
 
-##Youtube Channels
+## Youtube Channels
 + [Help](https://www.youtube.com/playlist?list=PLUzqDorR42SS6uod2mBLqBETma7aZdws9)
 + [Y7 Showreel](https://www.youtube.com/watch?v=ESXvX3TYtS8&list=PLUzqDorR42SToijgv_GgE0QUtJM3d4FOL)
 + [Live Coding](https://www.youtube.com/watch?v=mtfrFecJqwc&list=PLUzqDorR42SQpTcLEXTBuj-D0rAYYI52A)
 
-##Links
+## Links
 + __Sonic Pi__
     + [Official Tutorial](https://github.com/samaaron/sonic-pi/tree/master/etc/doc/tutorial/en)
     + [sonic-pi.net](http://www.sonic-pi.net)
