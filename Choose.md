@@ -13,7 +13,7 @@ live_loop :random do
 end 
 ```
 
-##.choose
+## .choose
 
 You can also call `.choose` on a list like this: `play [60, 65, 72].choose`
 
@@ -26,7 +26,7 @@ live_loop :random do
 end 
 ```
 
-##scale
+## scale
 
 Either way, this is particularly effective with a long list of possibilities.
 
