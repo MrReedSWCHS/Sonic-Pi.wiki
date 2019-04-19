@@ -1,4 +1,4 @@
-##:loop_
+## :loop_
 
 + Some Sonic Pi samples are made for looping
 + You can tell this because they have `loop_` in the name
@@ -8,7 +8,7 @@ Try this sample:
 sample :loop_industrial
 ```
 
-##sample_duration
+## sample_duration
 
 `sample_duration` calculates the length of any sample that follows it. 
 
@@ -21,7 +21,7 @@ live_loop :drums do
 end
 ```
 
-##beat_stretch
+## beat_stretch
 We can even tell the sample last a certain number of beat using `, beat_stretch:`
 
 If we know the number of beats the sample lasts (e.g. 4), we know how long to sleep!
