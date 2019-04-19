@@ -35,7 +35,7 @@ end
 
 The length of the sample remaining is the finish time - start time.
 
-If you use two variables s and f then you only need to write the numbers once:
+If you use two variables `s` and `f` then you only need to write the numbers once:
 
 ```ruby
 live_loop :slicing_drums do
