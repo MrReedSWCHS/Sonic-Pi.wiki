@@ -8,7 +8,7 @@ play :e4
 play :g4
 ```
 
-##Lists
+## Lists
 
 Better yet, we can list notes by enclosing them in square brackets `[]`, like this:
 
@@ -16,10 +16,10 @@ Better yet, we can list notes by enclosing them in square brackets `[]`, like th
 play [:c4, :e4, :g4]
 ```
 
-##Randomisation
+## Randomisation
 
 Lists are also very useful in [[Randomisation]].
 
-##What Next?
+## What Next?
 
 There is an even easier way to play [[Chords]]...
