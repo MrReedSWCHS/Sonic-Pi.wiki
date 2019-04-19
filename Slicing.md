@@ -1,6 +1,6 @@
 You don't need to play the whole sample. What if you only wanted a short section of it?
 
-##start: and end: options
+## start: and end: options
 
 Use `start:` and `end:` options where 0 is the beginning of the sample and 1 is the end.
 
@@ -13,7 +13,7 @@ live_loop :slicing_drums do
 end
 ```
 
-##Sleep the right length: a bit of maths
+## Sleep the right length: a bit of maths
 
 Depending on your BPM `sleep 4` is probably the wrong length if you don't want any silence in between (maybe you do, maybe you don't: you  should use your ears).
 
@@ -31,7 +31,7 @@ live_loop :slicing_drums do
 end
 ```
 
-##Using variables
+## Using variables
 
 The length of the sample remaining is the finish time - start time.
 
