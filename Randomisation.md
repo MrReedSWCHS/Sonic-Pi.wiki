@@ -1,6 +1,6 @@
 There are a few ways we can use randomness in Sonic Pi.
 
-##Using `rrand`
+## Using `rrand`
 
 `rrand` stands for Ranged Random. You tell it two numbers and it generates a random number in between them.
 
@@ -22,7 +22,7 @@ live_loop :random_notes do
 end
 ```
 
-##Using `rrand_i`
+## Using `rrand_i`
 
 In `rrand_i` the `i` stands for integer, which means a whole number (no decimals).
 
@@ -37,6 +37,6 @@ live_loop :random_semitones do
 end
 ```
 
-##Choose
+## Choose
 
 Try [[Choose]] for even more ways to make random choices.
