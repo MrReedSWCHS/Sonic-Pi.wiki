@@ -15,7 +15,7 @@ live_loop :drums do
 end
 ```
 
-##Pitch
+## Pitch
 
 You might have noticed that when you change the `rate:` the pitch changes. You could try using `rate:` with samples that have notes in them.
 
@@ -28,6 +28,6 @@ live_loop :guitar do
 end
 ```
 
-##.choose
+## .choose
 
 Read [[Choose]] for more info.
