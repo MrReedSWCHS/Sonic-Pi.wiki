@@ -18,7 +18,7 @@ sleep 1
 play_pattern [50, 52, 60, 62]
 ```
 
-##Change the sleep
+## Change the sleep
 
 `sleep 1` might be too long. The `play_pattern_timed` function lets us change the value of `sleep`.
 
@@ -30,7 +30,7 @@ For example:
 play_pattern_timed [50, 52, 60, 62], [0.25]
 ```
 
-##Change the sleep even more
+## Change the sleep even more
 
 We can even tell `play_pattern_timed` a list of different `sleep` times:
 
@@ -51,6 +51,6 @@ play 62
 sleep 0.25
 ```
 
-##What Next?
+## What Next?
 
 Try `play_pattern_timed` with [[Chords]] or [[Scales]]
