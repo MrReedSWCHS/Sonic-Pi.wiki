@@ -1,6 +1,6 @@
 Playing [[Lists]] of notes like `[:c3, :e3, :g3]` is useful...
 
-##chord
+## chord
 
 The `chord` function is even better. Try this:
 
@@ -15,7 +15,7 @@ If you start typing `chord(:e3,` (or whatever starting note you like) a drop-dow
 
 How many possibilities? Too many to list here!
 
-##Demo composition
+## Demo composition
 
 Why not compose a chord progression:
 
@@ -34,7 +34,7 @@ live_loop :chord_progression do
 end
 ```
 
-##What Next?
+## What Next?
 
 + [[Scales]] are very similar: try those out too
 + Combine the `chord` function with [[Choose]] randomisation to build up a great synth part.
